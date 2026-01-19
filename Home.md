@@ -7,3 +7,5 @@
 ## Cloning from source
 
 ## Installing from npmjs.org
+
+# Commands
