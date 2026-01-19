@@ -1,1 +1,2 @@
-- Home
+- [Home](https://github.com/theinfamousben/mcpkg/wiki)
+- [Installation](https://github.com/theinfamousben/mcpkg/wiki/installation)
