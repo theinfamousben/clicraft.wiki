@@ -1,1 +1,9 @@
-# Welcome to the mcpkg wiki!
+# Getting Started
+
+# Installation
+
+## Prerequisites
+
+## Cloning from source
+
+## Installing from npmjs.org
