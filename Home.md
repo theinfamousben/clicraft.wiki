@@ -1,5 +1,1 @@
-# Getting Started
-
-# Installation
-
-# Commands
+# For new users
